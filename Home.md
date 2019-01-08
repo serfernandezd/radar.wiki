@@ -1,1 +1,2 @@
-Welcome to the radar wiki!
+Welcome to the Radar project
+
